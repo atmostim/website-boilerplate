@@ -1,0 +1,53 @@
+@layer reset, base, layout, components, page, utilities;
+@layer reset {
+  html, body, p, ol, ul, li,
+  dl, dt, dd, blockquote, figure,
+  fieldset, legend, textarea, pre,
+  iframe, hr, h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    padding: 0;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  ul, ol {
+    list-style: none;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+}
+@layer base {
+  body {
+    background-color: darkblue;
+    color: white;
+  }
+}
+@layer pages {
+  body.services {
+    background-color: green;
+  }
+  body.services .style-example {
+    color: black;
+  }
+}
+@layer pages {
+  body.services.service-one {
+    background-color: red;
+  }
+  body.services.service-one .style-example {
+    font-size: 20px;
+  }
+}
+@layer pages {
+  body.services.service-two {
+    background-color: green;
+  }
+  body.services.service-two .style-example {
+    color: red;
+  }
+}
+
+/*# sourceMappingURL=site.css.map */
